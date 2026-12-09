@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-label="manaiakalani.info logo">
+<rect width="96" height="96" rx="22" fill="#0B3C49"/>
+<path d="M60 22 V54 C60 68 50 76 40 76 C28 76 22 67 24 58" fill="none" stroke="#F2C265" stroke-width="7" stroke-linecap="round"/>
+<path d="M24 58 L31 49" stroke="#F2C265" stroke-width="7" stroke-linecap="round"/>
+<circle cx="60" cy="19" r="5.5" fill="none" stroke="#F2C265" stroke-width="3.5"/>
+<path d="M12 86 q9-6 18 0 t18 0 t18 0 t18 0" fill="none" stroke="#5CC8D7" stroke-width="2.6" stroke-linecap="round" opacity=".7"/>
+</svg>
